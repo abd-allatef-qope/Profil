@@ -1,0 +1,483 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    transition: all 0.3s;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background-color: #FFFFFF;
+    color: #02112C;
+}
+
+header{
+    padding: 20px 120px;
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #d9f1fd;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+}
+
+.span-logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 40px;
+    width: 40px;
+    font-weight: 700;
+    background-color: #0578B7;
+    color: #FFFFFF;
+    font-size: 20px;
+    border-radius: 8px;
+}
+
+.span-text{
+    color: #02112C;
+    font-weight: 600;
+    font-size: 20px;
+}
+
+nav{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    align-items: center;
+}
+
+nav a{
+    font-size: 16px;
+    font-weight: 500;
+    color: #02112C;
+    text-decoration: none;
+    gap: 40px;
+}
+
+.Home{
+    color: #0578B7;
+}
+
+nav a:hover{
+    color: #0578B7;
+}
+
+button{
+    background-color: #0578B7;
+    color: #FFFFFF;
+    font-weight: 500;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    padding: 14px 28px;
+}
+
+button:hover{
+    color: #0578B7;
+    background-color:  #011755;
+    cursor: pointer;
+}
+
+/* HERO بداية ال */
+
+.Hero{
+    background-color: #F4FBFF;
+    padding: 96px 120px;
+}
+
+.all{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.riget{
+    width: 600px;
+}
+
+.froont{
+    background-color: #FFFFFF;
+    color: #0578B7;
+    border: 1px solid #C7E2F2;
+    border-radius: 100px;
+    padding: 6px 16px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    height: 35px;
+    width: 200px;
+}
+
+.froont i{
+    font-size: 10px;
+}
+
+h1{
+    font-weight: 700;
+    font-size: 56px;
+    color: #02112C;
+}
+
+strong{
+    color: #0578B7;
+}
+
+p{
+    color: #3D5D7D;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.bt{
+    padding-top: 35px;
+    display: flex;
+    gap: 8px;
+    margin-bottom: 55PX;
+}
+
+
+.dow{
+    background-color: #FFFFFF;
+    color: #0578B7;
+    border: 2PX solid #0578B7;
+}
+
+.hp{
+    display: flex;
+    gap: 50px;
+    width: 430px;
+}
+
+h2{
+    font-size: 32px;
+    font-weight: 700;
+    color: #02112C;
+}
+
+.hp p{
+    white-space: nowrap;
+}
+
+.left{
+    background-color: #D9F1FD;
+}
+
+.Hero-img{
+    position: relative;
+    width: 440px;
+    height: 500px;
+}
+.Hero-img:hover{
+    box-shadow: 25px 25px 2px -1px #D9F1FD;
+}
+
+/* HERO نهاية ال */
+
+
+/* Services بدايةال*/
+
+.Services{
+    padding: 65px 120px;
+    
+}
+
+.Services h2{
+    text-align: center;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.Services p{
+    text-align: center;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.Services p{
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.caeds{
+    margin-top: 30px;
+    right: 242px;
+    display: flex;
+    gap: 25px;
+    padding: 35px;
+    margin-top: 50px;
+}
+
+.card{
+    border: 1px solid #C7E2F2;
+    padding: 32px;
+    border-radius: 6px;
+}
+
+.card i{
+    width: 36px;
+    height: 36px;
+    font-size: 16px;
+    background-color: #D9F1FD;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.card h3{
+    color: #02112C;
+    font-size: 20px;
+    font-weight: 600;
+    margin: 10px;
+}
+
+.card p{
+    color: #3D5D7D;
+    font-size: 16px;
+    font-weight: 400;
+    text-align: justify;
+}
+
+/* Services نهاية ال */
+
+
+/* Projects بداية ال */
+
+.Projects{
+    padding: 96px 120px;
+    background-color: #F4FBFF;
+}
+
+.title-bok{
+    margin-bottom: 30px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.title-bok h2{
+    font-size: 40px;
+    font-weight: 700;
+    color: #02112C;
+}
+
+.title-bok button{
+    border-radius: 8px;
+    border: 2px solid #0578B7;
+    padding: 14px 28px;
+    display: flex;
+    gap: 10px;
+    background-color: #FFFFFF;
+    color: #0578B7;
+    font-size: 16px;
+    font-weight: 500;
+    justify-items: center;
+    align-items: center;
+}
+
+.title-bok button:hover{
+    background-color: #0578B7;
+    color: #FFFFFF;
+}
+
+.bokses{
+    width: 384px;
+    display: flex;
+    gap: 25px;
+}
+
+.boks{
+    border: 1px solid #C7E2F2; 
+    border-radius: 8px;
+}
+
+.imgs{
+    height: 240px;
+    width: 382px;
+    padding: 30px 48px 30px;
+}
+
+.imgs.g1{
+    background-color: #D9F1FD;
+}
+
+.imgs.g2{
+    background-color: #0578B7;
+}
+
+.imgs.g3{
+    background-color: #011755;
+}
+
+.pg1{
+    width: 288px;
+    height: 176px;
+    display: flex;
+    justify-items: center;
+    align-items: center;
+}
+
+.pg2{
+    width: 288px;
+    height: 176px;
+    display: flex;
+    justify-items: center;
+    align-items: center;
+}
+
+.hed{
+    padding: 24px;
+}
+
+.pg3{
+    
+    height: 176px;
+    display: flex;
+    justify-items: center;
+    align-items: center;
+    max-width: 288px;
+    max-height: 176px;
+}
+
+.boks h3{
+    color: #02112C;
+    width: 288px;font-weight: 600;
+}
+
+.boks p{
+    font-size: 16px;
+    font-weight: 400;
+    margin-bottom: 10px;
+}
+
+.Projects-spn{
+    display: flex;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.hed a{
+    color: #0578B7;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    margin-bottom: 10px;
+    
+}
+
+.hed a:hover{
+    background-color: #0578B7;
+    color: #FFFFFF;
+    cursor: pointer;
+}
+
+/* Projects نهاية ال */
+
+
+/* footer بداية ال */
+
+.footer{
+    padding: 80px 120px 32px 120px;
+    gap: 50px;
+    background-color: #02112C;
+}
+
+.footer-title{
+    display: block;
+    gap: 12px;
+    justify-content: space-between;
+
+}
+
+.footer-title h2{
+    font-size: 40px;
+    font-weight: 700;
+    color: #FFFFFF;
+}
+
+.btn{
+    background-color: #FFFFFF;
+    padding: 14px 28px;
+    display: flex;
+    gap: 10px;
+    color: #02112C;
+    border: none;
+    border-radius: 28px;
+    align-items: center;
+}
+
+.btn:hover{
+    background-color: #011755;
+    color: #FFFFFF;
+}
+
+.footer-footer{
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.footer-footer a{
+    display: flex;
+    gap: 32px;
+    color: #9FC4E6;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+hr{
+    margin: 50px 50px 5px;
+    color: #1B3F73;
+}
+
+.footer span{
+    color: #FFFFFF;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.footer-p{
+    font-size: 14px;
+    font-weight: 400;
+    margin: 10px 0;
+}
+
+.footer-link{
+    display: flex;
+    gap: 12px;
+    justify-items: center;
+    align-items: center;
+    width: 150px;
+    height: 150px;
+}
+
+.fa-brands.fa-github{
+    border: 1px solid #1B3F73;
+    border-radius: 22px;
+    color: #FFFFFF;
+    padding: 10px;
+}
+
+.fa-brands.fa-linkedin{
+    border: 1px solid #1B3F73;
+    border-radius: 22px;
+    color: #FFFFFF;
+    padding: 10px;
+}
+
+.fa-brands.fa-square-instagram{
+    border: 1px solid #1B3F73;
+    border-radius: 22px;
+    color: #FFFFFF;
+    padding: 10px;
+}
+
+/* footer نهاية ال */
